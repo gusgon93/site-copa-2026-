@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+.card-img-top {
+    width: 80%;
+    height: 80px;
+    object-fit: contain;
+    padding: 15px;
+    background-color: white;
+}
+
+.carousel-item img {
+    width: 10%;
+    height: 100px;
+    object-fit: contain;
+    margin: auto;
+    background-color: #ffffff;
+}
+
+
+#galeria img {
+    width: 100%;
+    height: 130px;
+    object-fit: contain;
+    padding: 10px;
+    background-color: white;
+}
+
+.fundo-legenda {
+    background-color: green;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+footer p {
+    margin: 0;
+}

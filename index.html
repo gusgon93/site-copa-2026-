@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Copa do Mundo 2026</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="bg-success text-white text-center p-4">
+        <h1>Copa do Mundo 2026</h1>
+        <p>Seleções, jogos, locais e horários</p>
+    </header>
+
+    <!-- Menu -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">Copa 2026</a>
+
+            <ul class="navbar-nav ms-auto flex-row gap-3">
+                <li class="nav-item">
+                    <a href="#selecoes" class="nav-link">Seleções</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#jogos" class="nav-link">Jogos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#galeria" class="nav-link">Galeria</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#sobre" class="nav-link">Sobre</a>
+                </li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Cards das seleções -->
+        <section id="selecoes" class="container my-5">
+
+            <h2 class="text-center mb-4">Seleções da Copa do Mundo 2026</h2>
+
+            <div class="row g-4">
+
+                <!-- Brasil -->
+                <article class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card h-100 shadow">
+                        <img src="brasil.png" class="card-img-top" alt="Bandeira do Brasil">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Brasil</h5>
+                            <p><strong>Primeiro jogo:</strong> Brasil x Marrocos</p>
+                            <p><strong>Local:</strong> New York/New Jersey Stadium</p>
+                            <p><strong>Data:</strong> 13/06/2026</p>
+                            <p><strong>Horário:</strong> 22:00</p>
+
+                            <a href="#jogo-brasil" class="btn btn-success">
+                                Ver jogo do Brasil
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Marrocos -->
+                <article class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card h-100 shadow">
+                        <img src="marrocos.png" class="card-img-top" alt="Bandeira do Marrocos">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Marrocos</h5>
+                            <p><strong>Primeiro jogo:</strong> Brasil x Marrocos</p>
+                            <p><strong>Local:</strong> New York/New Jersey Stadium</p>
+                            <p><strong>Data:</strong> 13/06/2026</p>
+                            <p><strong>Horário:</strong> 22:00</p>
+
+                            <a href="#jogo-marrocos" class="btn btn-danger">
+                                Ver jogo do Marrocos
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Argentina -->
+                <article class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card h-100 shadow">
+                        <img src="argentina.png" class="card-img-top" alt="Bandeira da Argentina">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Argentina</h5>
+                            <p><strong>Primeiro jogo:</strong> Argentina x Argélia</p>
+                            <p><strong>Local:</strong> Kansas City Stadium</p>
+                            <p><strong>Data:</strong> 17/06/2026</p>
+                            <p><strong>Horário:</strong> 01:00</p>
+
+                            <a href="#jogo-argentina" class="btn btn-primary">
+                                Ver jogo da Argentina
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- França -->
+                <article class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card h-100 shadow">
+                        <img src="franca.png" class="card-img-top" alt="Bandeira da França">
+
+                        <div class="card-body">
+                            <h5 class="card-title">França</h5>
+                            <p><strong>Primeiro jogo:</strong> França x Senegal</p>
+                            <p><strong>Local:</strong> New York/New Jersey Stadium</p>
+                            <p><strong>Data:</strong> 16/06/2026</p>
+                            <p><strong>Horário:</strong> 19:00</p>
+
+                            <a href="#jogo-franca" class="btn btn-danger">
+                                Ver jogo da França
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Espanha -->
+                <article class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card h-100 shadow">
+                        <img src="espanha.png" class="card-img-top" alt="Bandeira da Espanha">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Espanha</h5>
+                            <p><strong>Primeiro jogo:</strong> Espanha x Cabo Verde</p>
+                            <p><strong>Local:</strong> Atlanta Stadium</p>
+                            <p><strong>Data:</strong> 15/06/2026</p>
+                            <p><strong>Horário:</strong> 16:00</p>
+
+                            <a href="#jogo-espanha" class="btn btn-warning">
+                                Ver jogo da Espanha
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Portugal -->
+                <article class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card h-100 shadow">
+                        <img src="portugal.png" class="card-img-top" alt="Bandeira de Portugal">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Portugal</h5>
+                            <p><strong>Primeiro jogo:</strong> Portugal x Congo DR</p>
+                            <p><strong>Local:</strong> Houston Stadium</p>
+                            <p><strong>Data:</strong> 17/06/2026</p>
+                            <p><strong>Horário:</strong> 17:00</p>
+
+                            <a href="#jogo-portugal" class="btn btn-success">
+                                Ver jogo de Portugal
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Coreia do Sul -->
+                <article class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card h-100 shadow">
+                        <img src="coreiadosul.png" class="card-img-top" alt="Bandeira da Coreia do Sul">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Coreia do Sul</h5>
+                            <p><strong>Primeiro jogo:</strong> Coreia do Sul x Tchéquia</p>
+                            <p><strong>Local:</strong> Guadalajara Stadium</p>
+                            <p><strong>Data:</strong> 12/06/2026</p>
+                            <p><strong>Horário:</strong> 02:00</p>
+
+                            <a href="#jogo-coreia" class="btn btn-primary">
+                                Ver jogo da Coreia do Sul
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Croácia -->
+                <article class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card h-100 shadow">
+                        <img src="croacia.png" class="card-img-top" alt="Bandeira da Croácia">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Croácia</h5>
+                            <p><strong>Primeiro jogo:</strong> Inglaterra x Croácia</p>
+                            <p><strong>Local:</strong> Dallas Stadium</p>
+                            <p><strong>Data:</strong> 17/06/2026</p>
+                            <p><strong>Horário:</strong> 20:00</p>
+
+                            <a href="#jogo-croacia" class="btn btn-dark">
+                                Ver jogo da Croácia
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Japão -->
+                <article class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card h-100 shadow">
+                        <img src="japao.png" class="card-img-top" alt="Bandeira do Japão">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Japão</h5>
+                            <p><strong>Primeiro jogo:</strong> Japão na Copa 2026</p>
+                            <p><strong>Local:</strong> A definir</p>
+                            <p><strong>Data:</strong> A definir</p>
+                            <p><strong>Horário:</strong> A definir</p>
+
+                            <a href="#jogo-japao" class="btn btn-danger">
+                                Ver jogo do Japão
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Jogos de estreia -->
+        <section id="jogos" class="container my-5">
+
+            <h2 class="text-center mb-4">Jogos de Estreia</h2>
+
+            <div id="jogo-brasil" class="jogo-card">
+                <h3>Brasil</h3>
+                <p><strong>Jogo:</strong> Brasil x Marrocos</p>
+                <p><strong>Local:</strong> New York/New Jersey Stadium</p>
+                <p><strong>Data:</strong> 13/06/2026</p>
+                <p><strong>Horário:</strong> 22:00</p>
+            </div>
+
+            <div id="jogo-marrocos" class="jogo-card">
+                <h3>Marrocos</h3>
+                <p><strong>Jogo:</strong> Brasil x Marrocos</p>
+                <p><strong>Local:</strong> New York/New Jersey Stadium</p>
+                <p><strong>Data:</strong> 13/06/2026</p>
+                <p><strong>Horário:</strong> 22:00</p>
+            </div>
+
+            <div id="jogo-argentina" class="jogo-card">
+                <h3>Argentina</h3>
+                <p><strong>Jogo:</strong> Argentina x Argélia</p>
+                <p><strong>Local:</strong> Kansas City Stadium</p>
+                <p><strong>Data:</strong> 17/06/2026</p>
+                <p><strong>Horário:</strong> 01:00</p>
+            </div>
+
+            <div id="jogo-franca" class="jogo-card">
+                <h3>França</h3>
+                <p><strong>Jogo:</strong> França x Senegal</p>
+                <p><strong>Local:</strong> New York/New Jersey Stadium</p>
+                <p><strong>Data:</strong> 16/06/2026</p>
+                <p><strong>Horário:</strong> 19:00</p>
+            </div>
+
+            <div id="jogo-espanha" class="jogo-card">
+                <h3>Espanha</h3>
+                <p><strong>Jogo:</strong> Espanha x Cabo Verde</p>
+                <p><strong>Local:</strong> Atlanta Stadium</p>
+                <p><strong>Data:</strong> 15/06/2026</p>
+                <p><strong>Horário:</strong> 16:00</p>
+            </div>
+
+            <div id="jogo-portugal" class="jogo-card">
+                <h3>Portugal</h3>
+                <p><strong>Jogo:</strong> Portugal x Congo DR</p>
+                <p><strong>Local:</strong> Houston Stadium</p>
+                <p><strong>Data:</strong> 17/06/2026</p>
+                <p><strong>Horário:</strong> 17:00</p>
+            </div>
+
+            <div id="jogo-coreia" class="jogo-card">
+                <h3>Coreia do Sul</h3>
+                <p><strong>Jogo:</strong> Coreia do Sul x Tchéquia</p>
+                <p><strong>Local:</strong> Guadalajara Stadium</p>
+                <p><strong>Data:</strong> 12/06/2026</p>
+                <p><strong>Horário:</strong> 02:00</p>
+            </div>
+
+            <div id="jogo-croacia" class="jogo-card">
+                <h3>Croácia</h3>
+                <p><strong>Jogo:</strong> Inglaterra x Croácia</p>
+                <p><strong>Local:</strong> Dallas Stadium</p>
+                <p><strong>Data:</strong> 17/06/2026</p>
+                <p><strong>Horário:</strong> 20:00</p>
+            </div>
+
+            <div id="jogo-japao" class="jogo-card">
+                <h3>Japão</h3>
+                <p><strong>Jogo:</strong> Japão na Copa 2026</p>
+                <p><strong>Local:</strong> A definir</p>
+                <p><strong>Data:</strong> A definir</p>
+                <p><strong>Horário:</strong> A definir</p>
+            </div>
+
+        </section>
+
+        <!-- Galeria com Carrossel -->
+        <section id="galeria" class="container my-5">
+
+            <h2 class="text-center mb-4">Galeria de Bandeiras  com o Carrossel</h2>
+
+            <div id="carrosselBandeiras" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2500">
+
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <img src="brasil.png" class="d-block mx-auto imagem-carrossel" alt="Bandeira do Brasil">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="marrocos.png" class="d-block mx-auto imagem-carrossel" alt="Bandeira do Marrocos">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="argentina.png" class="d-block mx-auto imagem-carrossel" alt="Bandeira da Argentina">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="franca.png" class="d-block mx-auto imagem-carrossel" alt="Bandeira da França">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="espanha.png" class="d-block mx-auto imagem-carrossel" alt="Bandeira da Espanha">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="portugal.png" class="d-block mx-auto imagem-carrossel" alt="Bandeira de Portugal">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="coreiadosul.png" class="d-block mx-auto imagem-carrossel" alt="Bandeira da Coreia do Sul">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="croacia.png" class="d-block mx-auto imagem-carrossel" alt="Bandeira da Croácia">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="japao.png" class="d-block mx-auto imagem-carrossel" alt="Bandeira do Japão">
+                    </div>
+
+                </div>
+
+                <!-- Botão anterior -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#carrosselBandeiras" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <!-- Botão próximo -->
+                <button class="carousel-control-next" type="button" data-bs-target="#carrosselBandeiras" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Sobre -->
+        <section id="sobre" class="container my-5">
+
+            <div class="p-4 bg-light rounded shadow">
+                <h2>Sobre o Projeto</h2>
+
+                <p>
+                    Este site foi desenvolvido para uma atividade formativa de Desenvolvimento Web,
+                    utilizando HTML, CSS e Bootstrap.
+                </p>
+
+                <p>
+                    O projeto apresenta seleções da Copa do Mundo de 2026, cards informativos,
+                    botões com links internos, galeria de imagens com carrossel e HTML semântico.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+   
+    <footer class="bg-dark text-white text-center p-3">
+        <p> Copa do Mundo 2026</p>
+        <p>Atividade realizada com  os seguintes recursos: HTML, CSS e Bootstrap</p>
+    </footer>
+
+    <!-- Bootstrap JS: necessário para o carrossel funcionar -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
